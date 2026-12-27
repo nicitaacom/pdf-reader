@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- debug build only: its screens show on top of the lock screen, so a test over USB needs no PIN.
+     It lists the folder pdf-reader-test and nothing else (PdfFiles.kt), so nobody sees a PDF of his this way -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <activity
+            android:name=".MainActivity"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true" />
+        <activity
+            android:name=".ReaderActivity"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true" />
+        <!-- exported in the debug build only: adb opens it straight, without the share list -->
+        <activity
+            android:name=".UsbActivity"
+            android:exported="true"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true"
+            tools:replace="android:exported" />
+    </application>
+</manifest>

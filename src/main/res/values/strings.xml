@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="name">pdf-reader</string>
+
+    <!-- main screen -->
+    <string name="pdfs">PDFs</string>
+    <plurals name="pdfs_hint">
+        <item quantity="one">1 PDF · hold it to share or delete it</item>
+        <item quantity="other">%d PDFs · hold one to share or delete it</item>
+    </plurals>
+    <string name="searching">Searching this phone…</string>
+    <string name="no_pdfs">No PDF on this phone yet</string>
+    <string name="access_text">To list every PDF on this phone, pdf-reader needs All files access.\n\nIn the next screen scroll to pdf-reader, tap it, then switch it on.\n\npdf-reader has no internet permission: a PDF leaves this phone only when you share it.</string>
+    <string name="access_button">Open the switch</string>
+    <string name="phone_storage">Phone storage</string>
+
+    <!-- colours -->
+    <string name="colours">Colours</string>
+    <string name="dark">Dark</string>
+    <string name="light">Light</string>
+    <string name="red">Red</string>
+    <string name="orange">Orange</string>
+    <string name="yellow">Yellow</string>
+    <string name="green">Green</string>
+    <string name="cyan">Cyan</string>
+    <string name="turquoise">Turquoise</string>
+    <string name="violet">Violet</string>
+    <string name="purple">Purple</string>
+
+    <!-- ☰ menu -->
+    <string name="menu">Menu</string>
+    <string name="back">Back</string>
+    <string name="zoom_in">Zoom in</string>
+    <string name="zoom_out">Zoom out</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+
+    <!-- delete, trash, restore -->
+    <string name="delete_question">Delete this PDF?</string>
+    <string name="delete_text">%s goes into the trash. You can restore it for 30 days.</string>
+    <string name="cancel">Cancel</string>
+    <string name="deleted">In the trash for 30 days</string>
+    <string name="not_deleted">Android did not move this PDF to the trash. It is still in its folder.</string>
+    <string name="delete_elsewhere">This PDF was opened from another Android app. Delete it there.</string>
+    <string name="trash">Trash</string>
+    <plurals name="trash_hint">
+        <item quantity="one">1 PDF · tap it to restore it</item>
+        <item quantity="other">%d PDFs · tap one to restore it</item>
+    </plurals>
+    <string name="gone_on">%1$s · gone for good on %2$s</string>
+    <string name="restore_question">Restore this PDF?</string>
+    <string name="restore_text">%1$s goes back to %2$s.</string>
+    <string name="restore">Restore</string>
+    <string name="restored">Restored</string>
+    <string name="not_restored">Android did not restore this PDF. It is still in the trash.</string>
+
+    <!-- open PDF -->
+    <string name="opening">Opening…</string>
+    <string name="page_of">%1$d / %2$d</string>
+    <string name="percent">%d%%</string>
+    <string name="needs_password">This PDF is locked with a password. pdf-reader does not open those yet.</string>
+    <string name="not_found">This PDF is no longer on the phone.</string>
+    <string name="damaged">This PDF is damaged, Android\'s PDF engine does not open it.</string>
+    <string name="no_engine">Android\'s PDF engine is missing on this phone. Install the Google Play system update in Android\'s settings, then open this PDF again.</string>
+
+    <!-- USB -->
+    <string name="usb">USB</string>
+    <string name="usb_drive">the USB flash drive</string>
+    <string name="usb_wait_title">Plug in a USB flash drive</string>
+    <string name="usb_wait_text">%s is copied as soon as the drive is in.</string>
+    <string name="usb_computer_title">This USB cable goes to a computer</string>
+    <string name="usb_computer_text">Android lets the computer take the file:\n\n1. Swipe down, tap the USB notification, choose File transfer\n2. On the computer open this phone, then %1$s\n3. Copy %2$s\n\nA USB flash drive needs none of this: plug it in and the PDF is copied.</string>
+    <string name="usb_format_title">Android does not read this flash drive</string>
+    <string name="usb_format_text">It has to be formatted as FAT32 or exFAT.</string>
+    <string name="usb_copying">Copying…</string>
+    <string name="usb_done_title">Copied</string>
+    <string name="usb_done_text">%1$s is on %2$s. You can take it out now.</string>
+    <string name="usb_not_copied">Not copied</string>
+    <string name="done">Done</string>
+</resources>

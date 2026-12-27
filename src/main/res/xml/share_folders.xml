@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- /storage/emulated/0 is the phone's own storage, /storage/XXXX-XXXX an SD card, /mnt/media_rw/XXXX-XXXX a USB flash drive -->
+    <root-path
+        name="storage"
+        path="storage/" />
+    <root-path
+        name="drives"
+        path="mnt/media_rw/" />
+    <!-- a PDF opened from Gmail or Telegram: ReaderActivity keeps a copy here while it is open -->
+    <files-path
+        name="opened"
+        path="opened/" />
+</paths>
